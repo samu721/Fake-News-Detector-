@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fake News Detector</h1>
+            <p>Check the authenticity of news articles using AI</p>
+        </header>
+        
+        <!-- REPLACE THIS ENTIRE DIV WITH THE NEW VERSION -->
+        <div class="detector-box">
+            <input type="text" id="news-title" placeholder="News headline (optional)">
+            <textarea id="news-text" placeholder="Paste full article here..."></textarea>
+            <button id="check-btn">Check Authenticity</button>
+        </div>
+        <!-- END OF REPLACEMENT -->
+        
+        <div id="result" class="hidden">
+            <h2>Analysis Result</h2>
+            <div id="prediction-box">
+                <span id="prediction-text">Prediction will appear here</span>
+                <span id="confidence-text"></span>
+                <!-- Add this line to show prediction source -->
+                <span id="source-note" class="source-note"></span>
+            </div>
+            <div id="explanation">
+                <p>This AI model analyzes the text for patterns commonly found in fake news articles.</p>
+                <p>Results are based on machine learning and may not be 100% accurate.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
